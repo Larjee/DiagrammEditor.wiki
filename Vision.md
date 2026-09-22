@@ -38,17 +38,17 @@
 *Requirements are derived from the project's Terms of Reference, "Stage 1" section.*
 
 1. **FR-1.** The application must implement the WYSIWYG principle when editing diagrams.
-2. **FR-2.** The application must support multiple predefined sets of components (palettes of blocks and connectors).
+2. **FR-2.** The application must support multiple predefined sets of components, including blocks and connectors.
 3. **FR-3.** The user must be able to resize diagram components.
-4. **FR-4.** The user must be able to configure component styles: border, background, font, and line type.
-5. **FR-5.** Blocks must have connection ports that connectors can attach to.
-6. **FR-6.** Connectors must support inflection points, allowing their path to be reshaped.
-7. **FR-7.** The application must support multiple schemas, each of which defines constraints on:
+4. **FR-4.** The user must be able to configure component styles, including borders, backgrounds, fonts, and line types.
+5. **FR-5.** Blocks must provide connection ports to which connectors can be attached.
+6. **FR-6.** Connectors must support inflection points that allow the user to reshape their paths without changing the blocks they connect.
+7. **FR-7.** The application must support multiple schemas. Each schema must define constraints on:
    - the permitted component types;
    - the permitted number of ports per block;
    - the compatibility of connectors and blocks.
-8. **FR-8.** The application must support a strict editing mode, in which the active schema is enforced and violating it is not allowed.
-9. **FR-9.** The application must support a free editing mode, in which no schema is required and no constraints are checked.
+8. **FR-8.** The application must support a strict editing mode in which the active schema is enforced, and the application must prevent actions that violate its constraints.
+9. **FR-9.** The application must support a free editing mode in which no schema is required and no constraints are checked.
 
 ## 3. Non-Functional Requirements
 
